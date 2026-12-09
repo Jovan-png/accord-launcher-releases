@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.14",
-  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.14/accord-launcher-0.14.apk",
-  "notes": "Navi exit fix, sturdier USB player, Anki tile."
+  "versionCode": 15,
+  "versionName": "0.15",
+  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.15/accord-launcher-0.15.apk",
+  "notes": "Car alerts with the 3D car, calmer OBD alerts, miles left, smoother animations."
 }
