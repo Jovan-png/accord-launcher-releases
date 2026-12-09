@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "0.8",
-  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.8/accord-launcher-0.8.apk",
-  "notes": "Test release for self-update."
+  "versionCode": 9,
+  "versionName": "0.9",
+  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.9/accord-launcher-0.9.apk",
+  "notes": "Checks for updates by itself and shows a banner when one is available."
 }
