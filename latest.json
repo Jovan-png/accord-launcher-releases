@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9",
-  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.9/accord-launcher-0.9.apk",
-  "notes": "Checks for updates by itself and shows a banner when one is available."
+  "versionCode": 10,
+  "versionName": "0.10",
+  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.10/accord-launcher-0.10.apk",
+  "notes": "CarPlay mode on Home, album-art tinted cards, automatic update checks."
 }
