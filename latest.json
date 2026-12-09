@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "0.12",
-  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.12/accord-launcher-0.12.apk",
-  "notes": "Call screen, Bluetooth pairing, contacts & recents, USB music. Cleaner Navi mode."
+  "versionCode": 13,
+  "versionName": "0.13",
+  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.13/accord-launcher-0.13.apk",
+  "notes": "Car data from your OBD adapter: live gauges, check-engine codes, warnings."
 }
