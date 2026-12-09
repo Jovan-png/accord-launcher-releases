@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "0.10",
-  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.10/accord-launcher-0.10.apk",
-  "notes": "CarPlay mode on Home, album-art tinted cards, automatic update checks."
+  "versionCode": 11,
+  "versionName": "0.11",
+  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.11/accord-launcher-0.11.apk",
+  "notes": "Navi mode with Waze, configurable widgets, floating mini player."
 }
