@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.11",
-  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.11/accord-launcher-0.11.apk",
-  "notes": "Navi mode with Waze, configurable widgets, floating mini player."
+  "versionCode": 12,
+  "versionName": "0.12",
+  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.12/accord-launcher-0.12.apk",
+  "notes": "Call screen, Bluetooth pairing, contacts & recents, USB music. Cleaner Navi mode."
 }
