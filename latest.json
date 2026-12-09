@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "0.13",
-  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.13/accord-launcher-0.13.apk",
-  "notes": "Car data from your OBD adapter: live gauges, check-engine codes, warnings."
+  "versionCode": 14,
+  "versionName": "0.14",
+  "apk": "https://github.com/Jovan-png/accord-launcher-releases/releases/download/v0.14/accord-launcher-0.14.apk",
+  "notes": "Navi exit fix, sturdier USB player, Anki tile."
 }
